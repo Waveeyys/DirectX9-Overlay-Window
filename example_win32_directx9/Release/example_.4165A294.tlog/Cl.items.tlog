@@ -1,0 +1,8 @@
+E:\VS Projects\imgui\imgui.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui.obj
+E:\VS Projects\imgui\imgui_demo.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui_demo.obj
+E:\VS Projects\imgui\imgui_draw.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui_draw.obj
+E:\VS Projects\imgui\imgui_tables.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui_tables.obj
+E:\VS Projects\imgui\imgui_widgets.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui_widgets.obj
+E:\VS Projects\imgui\backends\imgui_impl_dx9.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui_impl_dx9.obj
+E:\VS Projects\imgui\backends\imgui_impl_win32.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\imgui_impl_win32.obj
+E:\VS Projects\imgui\examples\example_win32_directx9\main.cpp;E:\VS Projects\imgui\examples\example_win32_directx9\Release\main.obj
